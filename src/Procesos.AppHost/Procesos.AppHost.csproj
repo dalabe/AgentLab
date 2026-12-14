@@ -1,6 +1,7 @@
 <Project Sdk="Aspire.AppHost.Sdk/13.6.5">
 
   <ItemGroup>
+    <PackageReference Include="ModelContextProtocol" Version="1.4.2" />
     <ProjectReference Include="..\Procesos.McpServer\Procesos.McpServer.csproj" />
     <ProjectReference Include="..\Procesos.TokenService\Procesos.TokenService.csproj" />
     <ProjectReference Include="..\Procesos.ChatApi\Procesos.ChatApi.csproj" />
