@@ -4,8 +4,6 @@
 name: DAST
 
 on:
-  schedule:
-    - cron: '13 6 * * 1'
   workflow_dispatch:
   pull_request:
     paths:
